@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "istCAgQAo/8=",
+  "success": true,
+  "projectFilePath": "/Users/daniilalhimov/Desktop/MassSender/automassage.csproj",
+  "expectedPackageFiles": [
+    "/Users/daniilalhimov/.nuget/packages/wtelegramclient/4.3.10/wtelegramclient.4.3.10.nupkg.sha512"
+  ],
+  "logs": []
+}
